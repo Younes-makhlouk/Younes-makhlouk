@@ -45,13 +45,6 @@ I'm an M.Sc. Environmental Sciences student at Universität Trier, specialising 
       <sub>Field research · Lab analysis</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://younes-makhlouk.github.io/projects/rabat-reservoir.html"><img src="assets/rabat.jpg" alt="Satellite image of the reservoir near Rabat" width="100%"></a><br>
-      <a href="https://younes-makhlouk.github.io/projects/rabat-reservoir.html"><b>Rabat's drinking-water reservoir, 2017–2026</b></a><br>
-      <sub>Sentinel-2 · Water mapping</sub>
-    </td>
-  </tr>
 </table>
 
 ### Tools
