@@ -2,7 +2,6 @@
 
 I'm an M.Sc. Environmental Sciences student at Universität Trier, specialising in remote sensing and geoinformatics, with a background in geosciences and coastal sciences.
 
-**Looking for a working-student position (Werkstudent) or internship in Germany or Luxembourg, on-site or remote.**
 
 [Portfolio](https://younes-makhlouk.github.io/) · [CV (PDF)](https://younes-makhlouk.github.io/files/Younes_Makhlouk_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/younes-makhlouk-49816b154/) · [YouTube](https://www.youtube.com/@YounesMakhlouk-SBA3)
 
